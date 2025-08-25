@@ -22,6 +22,8 @@ function App() {
       <Route path="/myBlogs" element={<UserBlogs/>}></Route>
       <Route path="/myBlogs/:id" element={<BlogDetail/>}></Route>
       <Route path="/blogs/add" element={<AddBlogs />} />
+     
+
     </Routes>
     </main>
 
